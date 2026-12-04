@@ -6,10 +6,12 @@
 
 ## Download & Play (No Coding Setup Required)
 
-Download the installer for your computer from the repository's **Releases** page (`Releases -> Latest`):
+Download the installer for your computer from the [**GitHub Releases page**](https://github.com/munifhaikal/The-Chronicles-of-Tindirin-/releases/latest):
 
-- **Windows 10 / 11 (64-bit):** `ChroniclesOfTindirin-Setup-<version>.exe`
-- **Linux (64-bit Ubuntu 22.04+ / Debian 12+):** `ChroniclesOfTindirin-<version>.AppImage`
+- **Windows 10 / 11 (64-bit):** [`ChroniclesOfTindirin-Setup-1.0.1.exe`](https://github.com/munifhaikal/The-Chronicles-of-Tindirin-/releases/download/v1.0.1/ChroniclesOfTindirin-Setup-1.0.1.exe)
+- **Linux (64-bit Ubuntu 22.04+ / Debian 12+):** [`ChroniclesOfTindirin-1.0.1.AppImage`](https://github.com/munifhaikal/The-Chronicles-of-Tindirin-/releases/download/v1.0.1/ChroniclesOfTindirin-1.0.1.AppImage)
+
+> **Running straight from a cloned folder?** Double-click `run_game.bat` on Windows (or run `./run_game.sh` on Linux/macOS) — it creates `.venv`, installs dependencies, builds the frontend if needed, initializes the SQLite database, and opens the game automatically.
 
 ### Windows Install Steps
 1. Download `ChroniclesOfTindirin-Setup-<version>.exe` from the Releases page.
