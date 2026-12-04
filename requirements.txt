@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+langchain
+langchain-core
+langchain-openai
+langgraph
+psycopg
+psycopg-binary
+bcrypt
+cryptography
+pytest
+httpx
