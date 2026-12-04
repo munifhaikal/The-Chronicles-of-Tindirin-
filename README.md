@@ -23,6 +23,17 @@ Download the installer for your computer from the [**GitHub Releases page**](htt
 1. Download `ChroniclesOfTindirin-<version>.AppImage`.
 2. Make it executable (`chmod +x ChroniclesOfTindirin-*.AppImage`) and double-click (or run `./ChroniclesOfTindirin-*.AppImage`).
 
+### Run from Downloaded ZIP or Cloned Folder (`run_game.bat` / `run_game.sh`)
+If you downloaded the repository via **Code -> Download ZIP** (or `git clone`) instead of the Release installer above, make sure **Python 3.12+** and **Node.js 20+** are installed, then:
+- **Windows:** Unzip the folder and double-click **`run_game.bat`**.
+- **Linux / macOS:** Unzip the folder, run `chmod +x run_game.sh`, and run **`./run_game.sh`**.
+
+Both scripts run 4 automatic steps for you:
+1. Switch into the project folder cleanly.
+2. *(First run only)* Create `.venv` and install Python packages from `requirements.txt`.
+3. *(First run only)* Install frontend packages and build the static UI (`frontend/.output/public`).
+4. Initialize the local SQLite database via `launcher.py`, start FastAPI on `127.0.0.1`, and open the game in your browser. Every launch after the first starts in ~2 seconds.
+
 ### First-Run Setup (Your Own OpenAI API Key)
 1. The very first time you open the game, a **Setup Pop-up** appears before the login screen.
 2. Paste your personal **OpenAI API key** (get one at https://platform.openai.com/api-keys) and click **Test key**.
